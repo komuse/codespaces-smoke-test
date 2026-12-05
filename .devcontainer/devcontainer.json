@@ -1,0 +1,5 @@
+{
+  "name": "qwen4-trial",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postStartCommand": "nohup bash /workspaces/codespaces-smoke-test/trial/run.sh > /tmp/run_sh.out 2>&1 &"
+}
